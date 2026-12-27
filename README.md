@@ -6,7 +6,7 @@ An interactive **Power BI** sales analytics dashboard built to track and analyze
 ![Sales Dashboard 2021–22](Screenshot%202026-12-27%20211106.png)
 
 ## Data Model (Star Schema)
-![Power BI Data Model](images/Screenshot%202026-12-27%20211210.png)
+![Power BI Data Model](Screenshot 2026-12-27 211210.png)
 
 ## Data View (Cleaned Dataset)
 ![Sales Data Table](images/Screenshot%202026-12-27%20210722.jpg)
