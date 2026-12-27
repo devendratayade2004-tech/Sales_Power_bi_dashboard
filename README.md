@@ -3,7 +3,7 @@
 An interactive **Power BI** sales analytics dashboard built to track and analyze computer hardware sales performance across India for FY 2021–22. This project covers the full BI workflow—from data cleaning in **Power Query** and star-schema **Data Modeling** to interactive **KPIs**, **geospatial mapping**, and **filter slicing**.
 
 ## Dashboard Preview
-![Sales Dashboard 2021–22](images/Screenshot%202026-12-27%20211106.png)
+![Sales Dashboard 2021–22](Screenshot%202026-12-27%20211106.png)
 
 ## Data Model (Star Schema)
 ![Power BI Data Model](images/Screenshot%202026-12-27%20211210.png)
