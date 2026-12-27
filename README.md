@@ -5,12 +5,6 @@ An interactive **Power BI** sales analytics dashboard built to track and analyze
 ## Dashboard Preview
 ![Sales Dashboard 2021–22](Screenshot%202026-12-27%20211106.png)
 
-## Data Model (Star Schema)
-![Power BI Data Model](Screenshot 2026-12-27 211210.png)
-
-## Data View (Cleaned Dataset)
-![Sales Data Table](images/Screenshot%202026-12-27%20210722.jpg)
-
 ## Core Workflow & Features
 - **Power Query (ETL):** Cleaned, transformed, and shaped raw sales, state, and supervisor datasets into analysis-ready tables with proper data types and calculated columns (`Total_Cost`, `Total_Sales`).
 - **Data Modeling (Star Schema):** Connected three tables using one-to-many (`1:*`) relationships:
